@@ -1,0 +1,345 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suhrob Muminjanov вЂ” ELD Specialist</title>
+<meta name="description" content="Suhrob Muminjanov вЂ” ELD Specialist / Logistics Assistant. English B2, fast learner, ready for night shifts in US time zones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0f17; --bg2: #111827; --card: #151c2b; --line: #243049;
+    --text: #eef2f8; --muted: #94a0b8; --accent: #4f8cff; --accent2: #22d3a6; --warm: #ffb547;
+    --r: 22px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Manrope, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: fixed; inset: 0 0 auto 0; z-index: 20; backdrop-filter: blur(14px); background: rgba(11,15,23,.7); border-bottom: 1px solid transparent; transition: border-color .3s; }
+  nav.scrolled { border-color: var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; letter-spacing: -.3px; }
+  .logo span { color: var(--accent); }
+  .links { display: flex; gap: 26px; font-size: 14px; color: var(--muted); }
+  .links a:hover { color: var(--text); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 15px; transition: transform .2s, box-shadow .2s, background .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-main { background: var(--accent); color: #fff; box-shadow: 0 10px 30px -10px var(--accent); }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); }
+  .btn-ghost:hover { background: var(--card); }
+  nav .btn { padding: 9px 18px; font-size: 14px; }
+
+  .hero { min-height: 100svh; display: flex; align-items: center; position: relative; padding: 110px 0 60px; overflow: hidden; }
+  .glow { position: absolute; width: 620px; height: 620px; border-radius: 50%; filter: blur(110px); opacity: .28; pointer-events: none; }
+  .glow.a { background: var(--accent); top: -160px; right: -160px; animation: drift 14s ease-in-out infinite alternate; }
+  .glow.b { background: var(--accent2); bottom: -260px; left: -220px; opacity: .16; animation: drift 18s ease-in-out infinite alternate-reverse; }
+  @keyframes drift { to { transform: translate(-60px, 50px) scale(1.1); } }
+  .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; position: relative; }
+  .badge { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--muted); background: rgba(21,28,43,.6); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent2); animation: ping 2s infinite; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(34,211,166,.7); } 70%, 100% { box-shadow: 0 0 0 10px rgba(34,211,166,0); } }
+  h1 { font-size: clamp(44px, 7.4vw, 86px); line-height: 1.02; letter-spacing: -2.5px; font-weight: 800; margin: 22px 0 16px; }
+  h1 .w { display: inline-block; overflow: hidden; vertical-align: top; }
+  h1 .w > span { display: inline-block; transform: translateY(105%); animation: up .9s cubic-bezier(.2,.8,.2,1) forwards; }
+  h1 .w.second > span { animation-delay: .12s; color: var(--accent); }
+  @keyframes up { to { transform: none; } }
+  .role { font-size: clamp(19px, 2.4vw, 24px); font-weight: 600; color: var(--muted); min-height: 1.6em; }
+  .role b { color: var(--text); }
+  .caret { display: inline-block; width: 2px; height: 1.05em; background: var(--accent); vertical-align: -3px; margin-left: 3px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .lead { max-width: 520px; color: var(--muted); margin: 18px 0 30px; font-size: 17px; }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .eld { background: linear-gradient(180deg, var(--card), var(--bg2)); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.8); opacity: 0; transform: translateY(30px) rotate(1.5deg); animation: card 1s .5s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes card { to { opacity: 1; transform: rotate(1.5deg); } }
+  .eld-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 14px; }
+  .eld-head b { color: var(--accent2); }
+  .log { display: grid; grid-template-columns: 34px 1fr; row-gap: 10px; font-size: 11px; color: var(--muted); align-items: center; }
+  .bar { height: 10px; border-radius: 6px; background: var(--line); position: relative; overflow: hidden; }
+  .bar i { position: absolute; top: 0; bottom: 0; border-radius: 6px; transform: scaleX(0); transform-origin: left; animation: fill 1.2s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes fill { to { transform: scaleX(1); } }
+  .road { margin-top: 18px; height: 46px; position: relative; border-top: 1px dashed var(--line); overflow: hidden; }
+  .truck { position: absolute; top: 8px; left: 0; font-size: 26px; animation: drive 7s linear infinite; }
+  @keyframes drive { from { left: -12%; } to { left: 100%; } }
+  .eld-foot { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .eld-foot b { color: var(--text); }
+
+  section { padding: 90px 0; }
+  .kicker { color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+  h2 { font-size: clamp(30px, 4.4vw, 46px); letter-spacing: -1.2px; line-height: 1.1; margin: 10px 0 34px; }
+  .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .08s; } .d2 { transition-delay: .16s; } .d3 { transition-delay: .24s; }
+
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; transition: transform .3s, border-color .3s, opacity .8s; }
+  .card:hover { transform: translateY(-6px); border-color: #34446a; }
+  .ico { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 24px; background: rgba(79,140,255,.12); margin-bottom: 16px; }
+  .card h3 { font-size: 19px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+
+  .langs { display: grid; gap: 18px; }
+  .lang { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 20px 24px; }
+  .lang-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; gap: 10px; }
+  .lang-top b { font-size: 18px; }
+  .lang-top span { color: var(--muted); font-size: 14px; }
+  .meter { height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .meter i { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 1.4s .3s cubic-bezier(.2,.8,.2,1); }
+  .in .meter i { width: var(--w); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chip { padding: 10px 16px; border-radius: 999px; background: var(--bg2); border: 1px solid var(--line); font-size: 14px; font-weight: 600; transition: border-color .2s, transform .2s; }
+  .chip:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+  .tl { position: relative; padding-left: 34px; }
+  .tl::before { content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  .tl .line-fill { position: absolute; left: 9px; top: 6px; width: 2px; height: 0; background: linear-gradient(var(--accent), var(--accent2)); transition: height 1.6s .2s ease; }
+  .tl.in .line-fill { height: calc(100% - 12px); }
+  .step { position: relative; margin-bottom: 26px; }
+  .step:last-child { margin-bottom: 0; }
+  .step::before { content: ""; position: absolute; left: -31px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+  .step .when { font-size: 13px; color: var(--accent2); font-weight: 700; letter-spacing: .5px; }
+  .step h3 { font-size: 20px; margin: 2px 0 4px; }
+  .step p { color: var(--muted); font-size: 15px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+
+  .contact { text-align: center; background: linear-gradient(135deg, rgba(79,140,255,.16), rgba(34,211,166,.08)); border: 1px solid var(--line); border-radius: 32px; padding: 60px 24px; }
+  .contact h2 { margin-bottom: 12px; }
+  .contact p { color: var(--muted); margin-bottom: 28px; }
+  .contact .cta { justify-content: center; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 0 44px; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .two { grid-template-columns: 1fr; }
+    .why { grid-template-columns: 1fr; }
+    .links { display: none; }
+    .eld { animation-name: cardm; }
+    section { padding: 64px 0; }
+  }
+  @keyframes cardm { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+    .truck { display: none; }
+  }
+
+  .lang-toggle { display:flex; gap:4px; padding:4px; border:1px solid var(--line); border-radius:999px; background:rgba(21,28,43,.8); }
+  .lang-toggle button { min-width:38px; border:0; border-radius:999px; padding:7px 10px; color:var(--muted); background:transparent; font:700 13px Manrope,system-ui,sans-serif; cursor:pointer; }
+  .lang-toggle button[aria-pressed="true"] { color:#fff; background:var(--accent); }
+  #resume-pdf { padding:40px 0 70px; }
+  .pdf-heading { display:flex; align-items:end; justify-content:space-between; gap:22px; margin-bottom:20px; }
+  .pdf-heading h2 { margin-bottom:0; }
+  #pdfPreview { display:block; width:100%; height:min(78vh,900px); min-height:520px; border:1px solid var(--line); border-radius:var(--r); background:#fff; }
+  @media(max-width:860px) { nav .wrap { gap:12px; } .pdf-heading { display:block; } .pdf-heading .cta { margin-top:18px; } }
+  @media(max-width:540px) { #pdfPreview { min-height:420px; height:68vh; } .lang-toggle button { padding:7px 8px; } }
+
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">Suhrob<span>.</span></a>
+    <div class="links"><a href="#why">Why me</a><a href="#skills">Skills</a><a href="#path">Experience</a></div>
+    <div class="lang-toggle" role="group" aria-label="Resume language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>
+    <a class="btn btn-main" href="https://t.me/sssuhrob2" target="_blank" rel="noopener">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">`r`n  <meta name="robots" content="noindex, nofollow, noarchive">
+  <div class="glow a"></div><div class="glow b"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge"><span class="dot"></span>Open to work В· night shifts OK</div>
+      <h1><span class="w"><span>Suhrob</span></span><br><span class="w second"><span>Muminjanov</span></span></h1>
+      <div class="role"><b id="typed">ELD Specialist</b><span class="caret"></span></div>
+      <p class="lead">Entry-level candidate for an ELD Specialist role with B2 English, confident communication, and solid computer skills. Quick to learn new tools and ready for training in ELD workflows and company procedures.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="https://t.me/sssuhrob2" target="_blank" rel="noopener">вњ€ Message on Telegram</a>
+        <a class="btn btn-ghost" href="Suhrob_Muminjanov_CV_EN_ELD_final.pdf" download id="cvDownload">в¬‡ Download CV (PDF)</a>
+      </div>
+    </div>
+
+    <div class="eld" aria-hidden="true">
+      <div class="eld-head"><span>Driver log В· today</span><b>в—Џ compliant</b></div>
+      <div class="log">
+        <span>OFF</span><div class="bar"><i style="left:0;width:30%;background:#5b6b8c;animation-delay:.9s"></i><i style="left:86%;width:14%;background:#5b6b8c;animation-delay:2.1s"></i></div>
+        <span>SB</span><div class="bar"><i style="left:30%;width:12%;background:var(--warm);animation-delay:1.2s"></i></div>
+        <span>D</span><div class="bar"><i style="left:42%;width:30%;background:var(--accent);animation-delay:1.5s"></i></div>
+        <span>ON</span><div class="bar"><i style="left:72%;width:14%;background:var(--accent2);animation-delay:1.8s"></i></div>
+      </div>
+      <div class="road"><span class="truck">рџљљ</span></div>
+      <div class="eld-foot"><span>Drive left: <b>3h 40m</b></span><span>Cycle: <b>52 / 70h</b></span></div>
+    </div>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap">
+    <div class="kicker reveal">Why me</div>
+    <h2 class="reveal d1">Three things I bring to your dispatch team</h2>
+    <div class="why">
+      <div class="card reveal d1"><div class="ico">рџ—ЈпёЏ</div><h3>English B2</h3><p>Confident spoken and written English at B2 level.</p></div>
+      <div class="card reveal d2"><div class="ico">вљЎ</div><h3>Learns fast</h3><p>Quick to learn software and internal processes.</p></div>
+      <div class="card reveal d3"><div class="ico">рџЊ™</div><h3>Flexible hours</h3><p>Available for evening and night shifts in US time zones; ready to learn company procedures.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap two">
+    <div>
+      <div class="kicker reveal">Languages</div>
+      <h2 class="reveal d1">I speak three</h2>
+      <div class="langs">
+        <div class="lang reveal d1"><div class="lang-top"><b>English</b><span>B2 В· spoken &amp; written</span></div><div class="meter"><i style="--w:75%"></i></div></div>
+        <div class="lang reveal d2"><div class="lang-top"><b>Russian</b><span>Fluent</span></div><div class="meter"><i style="--w:92%"></i></div></div>
+        <div class="lang reveal d3"><div class="lang-top"><b>Uzbek</b><span>Intermediate</span></div><div class="meter"><i style="--w:58%"></i></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="kicker reveal">Skills</div>
+      <h2 class="reveal d1">What I'm good at</h2>
+      <div class="chips reveal d2">
+        <span class="chip">рџ’» Confident PC user</span>
+        <span class="chip">рџ¤– AI tools</span>
+        <span class="chip">рџ§­ New platforms fast</span>
+        <span class="chip">рџ§ Stress resistance</span>
+        <span class="chip">рџ”Ђ Multitasking</span>
+        <span class="chip">рџ›  Quick problem solving</span>
+        <span class="chip">рџ’¬ Clear communication</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="kicker reveal">Experience &amp; education</div>
+    <h2 class="reveal d1">My path so far</h2>
+    <div class="tl reveal d2">
+      <div class="line-fill"></div>
+      <div class="step"><div class="when">Next</div><h3>ELD Specialist / Logistics Assistant</h3><p>Interested in an entry-level ELD Specialist / Logistics Assistant role.</p></div>
+      <div class="step"><div class="when">3 months</div><h3>Intern В· Mars IT School</h3><p>Worked with documentation and spreadsheets, organized information, and learned digital tools and internal processes.</p></div>
+      <div class="step"><div class="when">Completed</div><h3>Registan LC &amp; International School</h3><p>English language courses В· Completed</p></div>
+      <div class="step"><div class="when">Completed</div><h3>Mars IT School</h3><p>Training program.</p></div>
+      <div class="step"><div class="when">In progress</div><h3>Secondary school В· 10th grade</h3><p>General education.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="contact reveal">
+      <div class="kicker">Let's talk</div>
+      <h2>Ready to learn and contribute</h2>
+      <p>Tashkent, Uzbekistan В· remote or on-site В· full-time or part-time</p>
+      <div class="cta">
+        <a class="btn btn-main" href="https://t.me/sssuhrob2" target="_blank" rel="noopener">вњ€ @sssuhrob2</a>
+        <a class="btn btn-ghost" href="tel:+998943488048">рџ“ћ +998943488048</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="resume-pdf">
+  <div class="wrap">
+    <div class="pdf-heading">
+      <div><div class="kicker reveal">RESUME PDF</div><h2 class="reveal d1">View or download the selected resume</h2></div>
+      <div class="cta">
+        <a id="pdfOpen" class="btn btn-ghost" href="Suhrob_Muminjanov_CV_EN_ELD_final.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <a id="pdfOther" class="btn btn-main" href="Suhrob_Muminjanov_CV_RU_ELD_final.pdf" download>Download Russian PDF</a>
+      </div>
+    </div>
+    <iframe id="pdfPreview" title="Resume PDF preview" src="Suhrob_Muminjanov_CV_EN_ELD_final.pdf#view=FitH"></iframe>
+  </div>
+</section>
+
+<footer>В© 2026 Suhrob Muminjanov</footer>
+
+<script>
+  const roles = ["ELD Specialist", "Logistics Assistant", "English B2 В· night shifts"];
+  const el = document.getElementById("typed");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let r = 0, i = roles[0].length, del = false;
+    (function tick() {
+      const w = roles[r];
+      el.textContent = w.slice(0, i);
+      if (!del && i < w.length) i++;
+      else if (!del) { del = true; return setTimeout(tick, 1800); }
+      else if (i > 0) i--;
+      else { del = false; r = (r + 1) % roles.length; }
+      setTimeout(tick, del ? 40 : 75);
+    })();
+  }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+  addEventListener("scroll", () => document.getElementById("nav").classList.toggle("scrolled", scrollY > 10), { passive: true });
+</script>
+
+<script>
+  const pdfFiles = {en:"Suhrob_Muminjanov_CV_EN_ELD_final.pdf",ru:"Suhrob_Muminjanov_CV_RU_ELD_final.pdf"};
+  const ruText = {
+    "Why me":"РџРѕС‡РµРјСѓ СЏ","Skills":"РќР°РІС‹РєРё","Experience":"РћРїС‹С‚","Contact":"РљРѕРЅС‚Р°РєС‚С‹",
+    "Open to work В· night shifts OK":"Р“РѕС‚РѕРІ Рє СЂР°Р±РѕС‚Рµ В· РЅРѕС‡РЅС‹Рµ СЃРјРµРЅС‹",
+    "ELD Specialist":"РЎРїРµС†РёР°Р»РёСЃС‚ ELD","Logistics Assistant":"РџРѕРјРѕС‰РЅРёРє РІ Р»РѕРіРёСЃС‚РёРєРµ",
+    "Entry-level candidate for an ELD Specialist role with B2 English, confident communication, and solid computer skills. Quick to learn new tools and ready for training in ELD workflows and company procedures.":"РќР°С‡РёРЅР°СЋС‰РёР№ РєР°РЅРґРёРґР°С‚ РЅР° РїРѕР·РёС†РёСЋ ELD Specialist: Р°РЅРіР»РёР№СЃРєРёР№ B2, СѓРІРµСЂРµРЅРЅРѕРµ РѕР±С‰РµРЅРёРµ Рё С…РѕСЂРѕС€РёРµ РЅР°РІС‹РєРё СЂР°Р±РѕС‚С‹ СЃ РєРѕРјРїСЊСЋС‚РµСЂРѕРј. Р‘С‹СЃС‚СЂРѕ РѕСЃРІР°РёРІР°СЋ РЅРѕРІС‹Рµ РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹ Рё РіРѕС‚РѕРІ РїСЂРѕР№С‚Рё РѕР±СѓС‡РµРЅРёРµ ELD-РїСЂРѕС†РµСЃСЃР°Рј Рё РїСЂР°РІРёР»Р°Рј РєРѕРјРїР°РЅРёРё.",
+    "вњ€ Message on Telegram":"вњ€ РќР°РїРёСЃР°С‚СЊ РІ Telegram","в¬‡ Download CV (PDF)":"в¬‡ РЎРєР°С‡Р°С‚СЊ СЂРµР·СЋРјРµ (PDF)",
+    "Driver log В· today":"Р–СѓСЂРЅР°Р» РІРѕРґРёС‚РµР»СЏ В· СЃРµРіРѕРґРЅСЏ","в—Џ compliant":"в—Џ С‚СЂРµР±РѕРІР°РЅРёСЏ СЃРѕР±Р»СЋРґРµРЅС‹",
+    "Drive left:":"Р’РѕР¶РґРµРЅРёРµ РѕСЃС‚Р°Р»РѕСЃСЊ:","Cycle:":"Р¦РёРєР»:",
+    "Three things I bring to your dispatch team":"Р§РµРј СЏ РјРѕРіСѓ Р±С‹С‚СЊ РїРѕР»РµР·РµРЅ РєРѕРјР°РЅРґРµ",
+    "English B2":"РђРЅРіР»РёР№СЃРєРёР№ B2","Confident spoken and written English at B2 level.":"РЈРІРµСЂРµРЅРЅРѕРµ СѓСЃС‚РЅРѕРµ Рё РїРёСЃСЊРјРµРЅРЅРѕРµ РѕР±С‰РµРЅРёРµ РЅР° Р°РЅРіР»РёР№СЃРєРѕРј РЅР° СѓСЂРѕРІРЅРµ B2.",
+    "Learns fast":"Р‘С‹СЃС‚СЂРѕ СѓС‡СѓСЃСЊ","Quick to learn software and internal processes.":"Р‘С‹СЃС‚СЂРѕ РѕСЃРІР°РёРІР°СЋ РЅРѕРІС‹Рµ РїСЂРѕРіСЂР°РјРјС‹ Рё СЂР°Р±РѕС‡РёРµ РїСЂРѕС†РµСЃСЃС‹.",
+    "Flexible hours":"Р“РёР±РєРёР№ РіСЂР°С„РёРє","Available for evening and night shifts in US time zones; ready to learn company procedures.":"Р“РѕС‚РѕРІ Рє РІРµС‡РµСЂРЅРёРј Рё РЅРѕС‡РЅС‹Рј СЃРјРµРЅР°Рј РїРѕ РІСЂРµРјРµРЅРё РЎРЁРђ; Р±С‹СЃС‚СЂРѕ РѕСЃРІР°РёРІР°СЋ РїСЂР°РІРёР»Р° РєРѕРјРїР°РЅРёРё.",
+    "Languages":"РЇР·С‹РєРё","I speak three":"РўСЂРё СЏР·С‹РєР°","English":"РђРЅРіР»РёР№СЃРєРёР№","B2 В· spoken & written":"B2 В· СѓСЃС‚РЅРѕ Рё РїРёСЃСЊРјРµРЅРЅРѕ",
+    "Russian":"Р СѓСЃСЃРєРёР№","Fluent":"РЎРІРѕР±РѕРґРЅРѕ","Uzbek":"РЈР·Р±РµРєСЃРєРёР№","Intermediate":"РЎСЂРµРґРЅРёР№ СѓСЂРѕРІРµРЅСЊ",
+    "What I'm good at":"РњРѕРё РЅР°РІС‹РєРё","рџ’» Confident PC user":"рџ’» РЈРІРµСЂРµРЅРЅР°СЏ СЂР°Р±РѕС‚Р° СЃ РџРљ","рџ¤– AI tools":"рџ¤– Р¦РёС„СЂРѕРІС‹Рµ РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹",
+    "рџ§­ New platforms fast":"рџ§­ Р‘С‹СЃС‚СЂРѕ РѕСЃРІР°РёРІР°СЋ РїР»Р°С‚С„РѕСЂРјС‹","рџ§ Stress resistance":"рџ§ РЎС‚СЂРµСЃСЃРѕСѓСЃС‚РѕР№С‡РёРІРѕСЃС‚СЊ",
+    "рџ”Ђ Multitasking":"рџ”Ђ РњРЅРѕРіРѕР·Р°РґР°С‡РЅРѕСЃС‚СЊ","рџ›  Quick problem solving":"рџ›  Р РµС€РµРЅРёРµ Р·Р°РґР°С‡","рџ’¬ Clear communication":"рџ’¬ Р“СЂР°РјРѕС‚РЅРѕРµ РѕР±С‰РµРЅРёРµ",
+    "Experience & education":"РћРїС‹С‚ Рё РѕР±СЂР°Р·РѕРІР°РЅРёРµ","My path so far":"РњРѕР№ РѕРїС‹С‚ Рё РѕР±СѓС‡РµРЅРёРµ",
+    "Next":"Р¦РµР»СЊ","ELD Specialist / Logistics Assistant":"ELD Specialist / РїРѕРјРѕС‰РЅРёРє РІ Р»РѕРіРёСЃС‚РёРєРµ",
+    "Interested in an entry-level ELD Specialist / Logistics Assistant role.":"Р Р°СЃСЃРјР°С‚СЂРёРІР°СЋ РЅР°С‡Р°Р»СЊРЅСѓСЋ РїРѕР·РёС†РёСЋ ELD Specialist / РїРѕРјРѕС‰РЅРёРєР° РІ Р»РѕРіРёСЃС‚РёРєРµ.",
+    "3 months":"3 РјРµСЃСЏС†Р°","Intern В· Mars IT School":"РЎС‚Р°Р¶С‘СЂ В· Mars IT School",
+    "Worked with documentation and spreadsheets, organized information, and learned digital tools and internal processes.":"Р Р°Р±РѕС‚Р°Р» СЃ РґРѕРєСѓРјРµРЅС‚Р°РјРё Рё С‚Р°Р±Р»РёС†Р°РјРё, СЃС‚СЂСѓРєС‚СѓСЂРёСЂРѕРІР°Р» РґР°РЅРЅС‹Рµ Рё РѕСЃРІР°РёРІР°Р» С†РёС„СЂРѕРІС‹Рµ РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹.",
+    "Completed":"Р—Р°РІРµСЂС€РµРЅРѕ","Registan LC & International School":"Registan LC & International School",
+    "English language courses В· Completed":"РљСѓСЂСЃС‹ Р°РЅРіР»РёР№СЃРєРѕРіРѕ СЏР·С‹РєР° В· Р·Р°РІРµСЂС€РµРЅС‹",
+    "Training program":"РџСЂРѕРіСЂР°РјРјР° РѕР±СѓС‡РµРЅРёСЏ","In progress":"Р’ РїСЂРѕС†РµСЃСЃРµ",
+    "Secondary school В· 10th grade":"РЎСЂРµРґРЅСЏСЏ С€РєРѕР»Р° В· 10-Р№ РєР»Р°СЃСЃ","General education.":"РћР±С‰РµРµ РѕР±СЂР°Р·РѕРІР°РЅРёРµ.",
+    "Let's talk":"РЎРІСЏР·Р°С‚СЊСЃСЏ","Ready to learn and contribute":"Р“РѕС‚РѕРІ СѓС‡РёС‚СЊСЃСЏ Рё РїСЂРёРЅРѕСЃРёС‚СЊ РїРѕР»СЊР·Сѓ",
+    "Tashkent, Uzbekistan В· remote or on-site В· full-time or part-time":"РўР°С€РєРµРЅС‚, РЈР·Р±РµРєРёСЃС‚Р°РЅ В· СѓРґР°Р»С‘РЅРЅРѕ РёР»Рё РЅР° РјРµСЃС‚Рµ В· РїРѕР»РЅР°СЏ РёР»Рё С‡Р°СЃС‚РёС‡РЅР°СЏ Р·Р°РЅСЏС‚РѕСЃС‚СЊ",
+    "рџ“ћ +998943488048":"рџ“ћ +998943488048",
+    "RESUME PDF":"Р Р•Р—Р®РњР• Р’ PDF","View or download the selected resume":"РџСЂРѕСЃРјРѕС‚СЂ Рё СЃРєР°С‡РёРІР°РЅРёРµ СЂРµР·СЋРјРµ",
+    "Open PDF":"РћС‚РєСЂС‹С‚СЊ PDF","Download Russian PDF":"РЎРєР°С‡Р°С‚СЊ PDF РЅР° СЂСѓСЃСЃРєРѕРј"
+  };
+  const originalNodes=[];
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement&&!n.parentElement.closest("script,style"))originalNodes.push([n,n.nodeValue]);}
+  function setResumeLanguage(lang){
+    document.documentElement.lang=lang;
+    document.title=lang==="ru"?"РЎСѓС…СЂРѕР± РњСѓРјРёРЅР¶Р°РЅРѕРІ вЂ” ELD Specialist":"Suhrob Muminjanov вЂ” ELD Specialist";
+    for(const [node,original] of originalNodes){const key=original.trim();const value=lang==="ru"&&Object.prototype.hasOwnProperty.call(ruText,key)?ruText[key]:key;node.nodeValue=original.replace(key,value);}
+    document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
+    const file=pdfFiles[lang],other=pdfFiles[lang==="en"?"ru":"en"];
+    const download=document.getElementById("cvDownload");download.href=file;download.download=file;
+    const preview=document.getElementById("pdfPreview");preview.src=file+"#view=FitH";preview.title=lang==="ru"?"РџСЂРµРґРїСЂРѕСЃРјРѕС‚СЂ СЂСѓСЃСЃРєРѕРіРѕ СЂРµР·СЋРјРµ":"English resume preview";
+    document.getElementById("pdfOpen").href=file;
+    const otherLink=document.getElementById("pdfOther");otherLink.href=other;otherLink.download=other;otherLink.textContent=lang==="en"?"Download Russian PDF":"РЎРєР°С‡Р°С‚СЊ PDF РЅР° Р°РЅРіР»РёР№СЃРєРѕРј";
+  }
+  document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setResumeLanguage(b.dataset.lang)));
+  const typed=document.getElementById("typed");
+  const roleObserver=new MutationObserver(()=>{if(document.documentElement.lang==="ru"&&typed.textContent!=="РЎРїРµС†РёР°Р»РёСЃС‚ ELD")typed.textContent="РЎРїРµС†РёР°Р»РёСЃС‚ ELD";});
+  roleObserver.observe(typed,{childList:true,characterData:true,subtree:true});
+  setResumeLanguage("en");
+</script>
+
+</body>
+</html>
+
