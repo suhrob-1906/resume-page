@@ -4,8 +4,8 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suhrob Muminjanov — ELD Specialist</title>
-<meta name="description" content="Suhrob Muminjanov — ELD Specialist / Logistics Assistant. English B2, fast learner, ready for night shifts in US time zones.">
+<title>Suhrob Muminjanov — ELD Specialist Candidate</title>
+<meta name="description" content="Suhrob Muminjanov — ELD Specialist candidate. English B2, Uzbek B2, flexible schedule, remote or on-site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -186,7 +186,7 @@
     <div class="why">
       <div class="card reveal d1"><div class="ico">🗣️</div><h3>English B2</h3><p>Confident spoken and written English at B2 level.</p></div>
       <div class="card reveal d2"><div class="ico">⚡</div><h3>Learns fast</h3><p>Quick to learn software and internal processes.</p></div>
-      <div class="card reveal d3"><div class="ico">🌙</div><h3>Flexible hours</h3><p>Available for evening and night shifts in US time zones; ready to learn company procedures.</p></div>
+      <div class="card reveal d3"><div class="ico">🌙</div><h3>Flexible hours</h3><p>Available for evening and night shifts. Remote or on-site; full-time or part-time. Ready for company training immediately.</p></div>
     </div>
   </div>
 </section>
@@ -298,7 +298,7 @@
     "Three things I bring to your dispatch team":"Чем я могу быть полезен команде",
     "English B2":"Английский B2","Confident spoken and written English at B2 level.":"Уверенное устное и письменное общение на английском на уровне B2.",
     "Learns fast":"Быстро учусь","Quick to learn software and internal processes.":"Быстро осваиваю новые программы и рабочие процессы.",
-    "Flexible hours":"Гибкий график","Available for evening and night shifts in US time zones; ready to learn company procedures.":"Готов к вечерним и ночным сменам по времени США; быстро осваиваю правила компании.",
+    "Flexible hours":"Гибкий график","Available for evening and night shifts. Remote or on-site; full-time or part-time. Ready for company training immediately.":"Готов к вечерним и ночным сменам. Удалённо или в офисе; полная или частичная занятость. Готов сразу пройти обучение в компании.",
     "Languages":"Языки","I speak three":"Три языка","English":"Английский","B2 · spoken & written":"B2 · устно и письменно",
     "Russian":"Русский","Fluent":"Свободно","Uzbek":"Узбекский","Upper-Intermediate (B2)":"Выше среднего (B2)",
     "What I'm good at":"Мои навыки","💻 Confident PC user":"💻 Уверенная работа с ПК","🤖 AI tools":"🤖 Цифровые инструменты",
@@ -324,7 +324,7 @@
   while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement&&!n.parentElement.closest("script,style"))originalNodes.push([n,n.nodeValue]);}
   function setResumeLanguage(lang){
     document.documentElement.lang=lang;
-    document.title=lang==="ru"?"Сухроб Муминжанов — ELD Specialist":"Suhrob Muminjanov — ELD Specialist";
+    document.title=lang==="ru"?"Сухроб Муминджанов — кандидат на позицию ELD Specialist":"Suhrob Muminjanov — ELD Specialist Candidate";
     for(const [node,original] of originalNodes){const key=original.trim();const value=lang==="ru"&&Object.prototype.hasOwnProperty.call(ruText,key)?ruText[key]:key;node.nodeValue=original.replace(key,value);}
     document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
     const file=pdfFiles[lang],other=pdfFiles[lang==="en"?"ru":"en"];
